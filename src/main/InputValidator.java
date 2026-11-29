@@ -21,9 +21,8 @@ public class InputValidator {
 		}
 	}
 
-	public static double validateInputParams(Scanner input, String promt) {
+	public static double validateInputParams(Scanner input) {
 		while (true) {
-			System.out.print(promt);
 			String inputString = input.nextLine().strip().replace(',', '.');
 
 			try {
