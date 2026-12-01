@@ -1,5 +1,6 @@
 package menu;
 
+import java.util.List;
 import java.util.Scanner;
 
 public class MenuDecoration {
@@ -18,5 +19,11 @@ public class MenuDecoration {
 	public static void waitEnter(Scanner input) {
 		System.out.println("Нажмите Enter, чтобы продолжить...");
 		input.nextLine();
+	}
+
+	public static void printMenu(List<String> items) {
+		for (String item : items) {
+			System.out.println(item);
+		}
 	}
 }

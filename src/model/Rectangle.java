@@ -23,12 +23,14 @@ public class Rectangle {
 			);
 
 	public static void calc(Scanner input) {
+
 		Params p = inputParams(input);
 		showParams(p);
 
 		while (true) {
 			System.out.println("Выберите действие:");
-			showMenu();
+			MenuDecoration.printMenu(menuItems);
+			System.out.printf("%nВаш выбор: ");
 
 			// Выбор пункта меню
 			int choice = InputValidator.validateMenuChoice(input, menuItems.size());
@@ -67,21 +69,13 @@ public class Rectangle {
 				}
 
 				case 7 -> {
-					System.out.println("Выход");
+					System.out.print("Выход\n\n");
 					return;
 				}
 
 				default -> System.out.println("Неизвестное действие!");
 			}
 		}
-	}
-
-	// Показ меню выбора действий
-	private static void showMenu() {
-		for (String item : menuItems) {
-			System.out.println(item);
-		}
-		System.out.printf("%nВаш выбор: ");
 	}
 
 	// Запрос параметров фигуры
